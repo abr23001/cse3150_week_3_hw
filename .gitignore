@@ -1,0 +1,12 @@
+solution.out
+test_homework.py
+cse_3150_week_3_hw.pdf
+__pycache__/
+*.py
+*pyc
+*pyd
+
+*.o
+*.out
+.pytest_cache/
+
